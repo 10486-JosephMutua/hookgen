@@ -33,7 +33,7 @@ Make sure you have `uv` installed. If not, get it here: [astral.sh/uv](https://a
 ### Installation
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/hookgen-ai.git
+   git clone https://github.com/10486-JosephMutua/hookgen.git
    cd hookgen-aicls
 
 2.  **Sync dependencies**
